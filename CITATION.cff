@@ -1,8 +1,37 @@
 cff-version: 1.2.0
-message: "Please cite the associated article and identify the workflow version used."
+message: "Please cite the article below and report the workflow release or commit you used."
 title: "Atmosphere and ocean Blender workflow"
 type: software
 authors:
   - family-names: Ma
     given-names: Tian
+    orcid: "https://orcid.org/0009-0002-5988-9564"
+version: "1.0.0"
+date-released: "2026-10-11"
+repository-code: "https://github.com/TianMa26/atmos-ocean-blender-workflow"
 abstract: "An editable Blender workflow for three-dimensional visualization in atmospheric and ocean sciences, with a Northwest Pacific circulation example."
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ma
+      given-names: Tian
+      orcid: "https://orcid.org/0009-0002-5988-9564"
+    - family-names: Xin
+      given-names: Rui
+    - family-names: Yu
+      given-names: Wei-Dong
+    - family-names: Lu
+      given-names: Lv
+    - family-names: Speich
+      given-names: Sabrina
+    - family-names: Zhu
+      given-names: Xia-Yang
+    - family-names: Su
+      given-names: Hui
+  title: >-
+    A three-dimensional circulation pathway reinforces successive winter–spring
+    quasi-biweekly oscillations over the Northwest Pacific
+  journal: "Communications Earth & Environment"
+  year: 2026
+  date-published: "2026-12-15"
+  doi: "10.1038/s43247-026-04296-z"

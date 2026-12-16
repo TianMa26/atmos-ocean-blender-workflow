@@ -31,14 +31,17 @@ prepare matching terrain and map assets and adjust the composition.
 
 ## Data and references
 
+This project adapts the scene used for Fig. 3a in
+[Ma et al. (2026), *Communications Earth & Environment*](https://doi.org/10.1038/s43247-026-04296-z).
+The [Zenodo archive](https://doi.org/10.5281/zenodo.18083144) contains the original
+Blender scenes and assets for Fig. 3a and 3b.
+
 The supplied humidity map shows the December–May, 1979–2020 ERA5 mean specific
 humidity over 300–900 hPa. The scene covers 115–180°E and 0–25°N.
 
 - [ERA5](https://doi.org/10.1002/qj.3803)
-- [NOAA ETOPO 2022, 15 arc-second](https://doi.org/10.25921/fd45-gt74), identified
-  as the terrain source in the manuscript; the supplied file's exact version is undocumented.
-- [Zenodo reproduction package](https://doi.org/10.5281/zenodo.18083144), including
-  the paper's figure-reproduction materials.
+- The article identifies [NOAA ETOPO 2022, 15 arc-second](https://doi.org/10.25921/fd45-gt74)
+  as the terrain source. The exact version of the supplied terrain file is undocumented.
 
 Scientific inputs and derived maps retain their source conditions; see
 [licensing](../LICENSE.md). Tutorial acknowledgements are in the

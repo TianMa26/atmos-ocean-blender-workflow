@@ -28,14 +28,22 @@ the supplied scene scripts. Project READMEs describe the operations and data sou
 
 ## Related article
 
-The WNP project originated from Fig. 3a of *A three-dimensional circulation pathway
-reinforces successive winter–spring quasi-biweekly oscillations over the Northwest
-Pacific*, by Tian Ma and colleagues. Figure-reproduction materials are deposited on
-[Zenodo](https://doi.org/10.5281/zenodo.18083144). This repository shares an editable
-workflow that can develop further and support other scientific illustrations.
+The [Northwest Pacific example](wnp_cell/README.md) builds on the Blender scene
+used for Fig. 3a in the following article.
 
-Please cite the associated article and identify the release or commit used when
-using this work in research.
+Ma, T., Xin, R., Yu, W.-D., Lu, L., Speich, S., Zhu, X.-Y. & Su, H. (2026).
+A three-dimensional circulation pathway reinforces successive winter–spring
+quasi-biweekly oscillations over the Northwest Pacific.
+*Communications Earth & Environment*. <https://doi.org/10.1038/s43247-026-04296-z>
+
+To reproduce the published figures, use the [archived code and figure data on
+Zenodo](https://doi.org/10.5281/zenodo.18083144), which include the Blender scenes
+for both panels of Fig. 3. To adapt the visualization, start with the editable
+project in this repository.
+
+If you use this workflow in research, please cite the article and report the
+[release](https://github.com/TianMa26/atmos-ocean-blender-workflow/releases)
+or commit you used.
 
 ## Reuse
 
